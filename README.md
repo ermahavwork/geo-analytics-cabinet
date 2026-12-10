@@ -304,7 +304,7 @@ npm run test:e2e
 <details>
 <summary>Запуск без контейнеров приложения (для разработки)</summary>
 
-Нужны Node.js 24 и Docker для базы.
+Нужны Node.js 24 и Docker для базы. Зависимости последних версий; TypeScript остаётся на 6.x, пока `@nestjs/schematics` и `typescript-eslint` не поддерживают 7.
 
 ```bash
 # база на localhost:5433
