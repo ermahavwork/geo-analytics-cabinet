@@ -11,7 +11,7 @@ import { provisionAppRole } from '../src/db/provision.js';
 export default async function setup() {
   const container = process.env.TEST_DATABASE_URL
     ? null
-    : await new PostgreSqlContainer('postgres:18-alpine').start();
+    : await new PostgreSqlContainer('postgres:19-alpine').start();
 
   const ownerUrl =
     process.env.TEST_DATABASE_URL ?? container!.getConnectionUri();

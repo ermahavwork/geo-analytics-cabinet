@@ -20,7 +20,7 @@
     "recharts": "^3.11.3"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.2",
+    "@playwright/test": "^1.66.0",
     "@tailwindcss/turbopack": "^4.3.5",
     "@types/node": "^26",
     "@types/react": "^19",
