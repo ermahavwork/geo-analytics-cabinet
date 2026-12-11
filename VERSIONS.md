@@ -62,10 +62,10 @@
 | react | 19.3.1 | node_modules |
 | react-dom | 19.3.1 | node_modules |
 | recharts | 3.11.3 | node_modules |
-| @playwright/test | 1.65.2 | node_modules |
+| @playwright/test | 1.66.0 | node_modules |
 | @tailwindcss/turbopack | 4.3.5 | node_modules |
 | @types/node | 26.6.12 | node_modules |
-| @types/react | 19.3.0 | node_modules |
+| @types/react | 19.3.3 | node_modules |
 | @types/react-dom | 19.3.0 | node_modules |
 | eslint | 10.16.0 | node_modules |
 | eslint-config-next | 16.5.1 | node_modules |
